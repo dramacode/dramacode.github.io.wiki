@@ -12,5 +12,5 @@
 * Les identifiants de vers sont construits à partir de leur numérotation. Conformément à la spécification xml, l’identifiant doit commencer par une lettre, car en effet, il n’y a pas de numéro naturel dans un texte (page ? vers ? paragraphe ? mot ?…)
 
 Question à discuter, par quelle lettre faire commencer l’identifiant d’un vers ?
-* l ? logique TEI <l n="102" xml:id="l102">, ce qui assure qu’il n’y a pas de collision avec d’autre composants textuels (mot=<w>, paragraphe=<p>, page =<pb>…)
+* l ? logique TEI `<l n="102" xml:id="l102">`, ce qui assure qu’il n’y a pas de collision avec d’autre composants textuels (mot=`<w>`, paragraphe=`<p>`, page =`<pb>`…)
 * ou v ? pour vers ? (pas encore de collision TEI)
