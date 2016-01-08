@@ -10,7 +10,7 @@
 * Dans un acte (ou intermède), les scènes sont numérotées séquentiellement sur deux chiffres `<div type="scene" xml:id="II03" n="3">` « Acte II scène 3 ».
 * Dans une scène (ou dans certains prologues ou intermèdes courts), les répliques sont numérotées séquentiellement (pas de 0 initial, trop lourd, une scène pouvant comporter 0 à plus de 100 répliques) `<sp xml:id="IV05-5" who="tartuffe">`  « Acte IV scène 5, 5e réplique » (Tartuffe)
 * Les identifiants de vers sont construits à partir de leur numérotation. Conformément à la spécification xml, l’identifiant doit commencer par une lettre, car en effet, il n’y a pas de numéro naturel dans un texte (page ? vers ? paragraphe ? mot ?…)
-
 Question à discuter, par quelle lettre faire commencer l’identifiant d’un vers ?
 * l ? logique TEI `<l n="102" xml:id="l102">`, ce qui assure qu’il n’y a pas de collision avec d’autre composants textuels (mot=`<w>`, paragraphe=`<p>`, page =`<pb>`…)
 * ou v ? pour vers ? (pas encore de collision TEI)
+IG: je vote pour l, parce que l'anglais est la langue de circulation TEI la plus répandue, mais je conçois que l'argument soit discutable... En tout cas, l assure une plus grande lisibilité par les non-francophones, qui peuvent avoir besoin d'interroger nos textes.
