@@ -8,6 +8,8 @@ S’il s’agissait de les poser à la main, le profit ne vaudrait pas la peine,
  * Vérification — Par comparaison avec une édition de référence, la numérotation automatique des vers permet de détecter du texte perdu, d’assurer que tous les vers rompus sont bien notés (le marquage des vers rompus avec l’attribut @part="I" 1 vers initial, @part="M" 0 ou + vers médian, @part="F" vers final).
  * Citation — Certaines éditions, par exemple le Molière de l’OBVIL, sont reliées à d’autres corpus comme de la critique littéraire. Établir les identifiants permet d’assurer les liens de retour au texte depuis sa citation.
 
+Quelques idées de consignes
+
 * Les identifiants sont inscrits en XML dans l’attribut @xml:id.
 * Un identifiant doit être strictement unique à l’échelle d’un fichier. La casse est significative (“a” différent de “A”), mais, il ne faut surtout pas créer des identifiants qui ne se différencie que par la casse, sous peine de confusions. Comme un identifiant peut devenir un nom de fichier (ex: chapitre dans un epub ou sur un site) on adoptera les mêmes consignes évitant les confusions entre les systèmes : pas de lettres accentuées.
 * Dans l’idéal, un patron identifiant doit être compréhensible par un humain, se ranger automatiquement en ordre alphabétique selon la séquence de la pièce, mais, ne pas être un pur numéro séquentiel qui résiste mal aux suppressions et insertions. Attention, la casse, certains systèmes (ex: MS.Windows) refuse de distinguer 
