@@ -1,4 +1,12 @@
+Est-ce utile de poser des identifiants sur tous les composants textuels d’une pièce de théâtre ?
 
+IG: Sur les projets anglais que j'ai regardés, j'ai toujours trouvé des numérotations en continu. C'est assez lourd si on donne un xml:id à chaque vers. La question est: en avons-nous besoin pour la recherche, pour les références? Intuitivement, je tends à dire que oui, mais n'ayant pas vu d'usages d'xml:id, je garde une réserve.
+
+S’il s’agissait de les poser à la main, le profit ne vaudrait pas la peine, mais il s’agit ici de fixer des règles automatisables pour qu’un programme puisse étiqueter les composants textuels. Quelques avantages :
+
+ * Automatisation — Assurer un patron consistant d’identification permet d’automatiser la transformation d’une référence en identifiant (ex : Acte III scène 4 => III04)
+ * Vérification — Par comparaison avec une édition de référence, la numérotation automatique des vers permet de détecter du texte perdu, d’assurer que tous les vers rompus sont bien notés (le marquage des vers rompus avec l’attribut @part="I" 1 vers initial, @part="M" 0 ou + vers médian, @part="F" vers final).
+ * Citation — Certaines éditions, par exemple le Molière de l’OBVIL, sont reliées à d’autres corpus comme de la critique littéraire. Établir les identifiants permet d’assurer les liens de retour au texte depuis sa citation.
 
 * Les identifiants sont inscrits en XML dans l’attribut @xml:id.
 * Un identifiant doit être strictement unique à l’échelle d’un fichier.
@@ -10,7 +18,9 @@
 * Dans un acte (ou intermède), les scènes sont numérotées séquentiellement sur deux chiffres `<div type="scene" xml:id="II03" n="3">` « Acte II scène 3 ».
 * Dans une scène (ou dans certains prologues ou intermèdes courts), les répliques sont numérotées séquentiellement (pas de 0 initial, trop lourd, une scène pouvant comporter 0 à plus de 100 répliques) `<sp xml:id="IV05-5" who="tartuffe">`  « Acte IV scène 5, 5e réplique » (Tartuffe)
 * Les identifiants de vers sont construits à partir de leur numérotation. Conformément à la spécification xml, l’identifiant doit commencer par une lettre, car en effet, il n’y a pas de numéro naturel dans un texte (page ? vers ? paragraphe ? mot ?…)
+
 Question à discuter, par quelle lettre faire commencer l’identifiant d’un vers ?
+
 * l ? logique TEI `<l n="102" xml:id="l102">`, ce qui assure qu’il n’y a pas de collision avec d’autre composants textuels (mot=`<w>`, paragraphe=`<p>`, page =`<pb>`…)
 * ou v ? pour vers ? (pas encore de collision TEI)
 IG: je vote pour l, parce que l'anglais est la langue de circulation TEI la plus répandue, mais je conçois que l'argument soit discutable... En tout cas, l assure une plus grande lisibilité par les non-francophones, qui peuvent avoir besoin d'interroger nos textes.
