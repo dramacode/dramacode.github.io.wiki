@@ -1,1 +1,0 @@
-Sur Théâtre Classique, la numérotation des vers d'un prologue se prolonge en continu sur le texte de l'acte ou des actes qui suivent, est-ce la meilleurs solution ?
