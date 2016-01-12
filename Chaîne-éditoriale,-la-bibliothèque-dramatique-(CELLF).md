@@ -3,4 +3,4 @@ La bibliothèque dramatique est une collection de pièces de théâtre classique
 * stylage du document traitement de textes
 * conversion automatique vers XML/TEI avec [Odette](http://obvil-dev.paris-sorbonne.fr/developpements/Odette/)
 * vérification du XML avec un schéma (&lt;teiHeader> métadonnées, @xml:id identifiants, @who attribution des répliques aux personnages)
-* enrichissement du fichier XML/TEI et création de liens (<ref>) du Lexique vers le texte, et du texte vers le Lexique pour faciliter la navigation dans le fichier.
+* enrichissement du fichier XML/TEI et création de liens (&lt;ref>) du Lexique vers le texte, et du texte vers le Lexique pour faciliter la navigation dans le fichier.
