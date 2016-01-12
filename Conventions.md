@@ -67,14 +67,14 @@ Corps du texte :
 * Appliquer le style Acte au titre « Prologue » ou « Acte »
 *  Le titre de la liste présentant les personnages au début du texte est stylé en Titre 2. La description des rôles est stylée en deux parties : le nom du personnage porte le style &lt;role> et la description &lt;roleDesc> (cf. exemple dans  ''Règles générales'')
 * Styler le texte du Prologue comme le texte de la pièce : 
-** la liste des personnages en début de scène ou d’intermèdes est stylée en &lt;stage>
-** le texte en prose en Normal, 
-**  les vers en &lt;l.n>
-**  les vers rompus en &lt;l.n> (pour la première partie du vers) et &lt;l.part>,  
-**  les locuteurs sont stylés en &lt;speaker>, 
-**  les didascalies sont en &lt;stage>
-**  si un titre non-hiérarchique (ex : Lettre) apparaît dans le texte d’une scène, le stylé en &lt;label>
-** si dans une réplique certains passages sont en italique (ex : propos rapportés, langue étrangère, etc.) celui-ci doit être conservé
+    * la liste des personnages en début de scène ou d’intermèdes est stylée en &lt;stage>
+    * le texte en prose en Normal, 
+    *  les vers en &lt;l.n>
+    *  les vers rompus en &lt;l.n> (pour la première partie du vers) et &lt;l.part>,  
+    *  les locuteurs sont stylés en &lt;speaker>, 
+    *  les didascalies sont en &lt;stage>
+    *  si un titre non-hiérarchique (ex : Lettre) apparaît dans le texte d’une scène, le stylé en &lt;label>
+    * si dans une réplique certains passages sont en italique (ex : propos rapportés, langue étrangère, etc.) celui-ci doit être conservé
 * La mention indiquant la fin d’un Acte (ex : ''Fin du premier Acte'' ) est stylée en &lt;trailer>  
 
 ## Récapitulatif éléments et correspondants sur la feuille de styles
