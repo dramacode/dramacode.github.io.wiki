@@ -4,4 +4,5 @@ Au terme de ces différentes phases du projet, la chaîne éditoriale peut être
 - vérification par un, deux ou trois relecteurs, par confrontation visuelle avec le texte d'origine, d'une part, et par analyse des balises utilisées pour d'autres pièces du projet, d'autre part;
 - création d'une CSS et transformation HTML;
 - mise en ligne.
+
 En réalité, certaines pièces ont été mises en ligne sans CSS, et certaines ont été mises en ligne avant relecture. Ce travail de relecture est actuellement à terminer, tout en harmonisant les pratiques d'encodage avec le reste des pièces déposées sous dramacode.
