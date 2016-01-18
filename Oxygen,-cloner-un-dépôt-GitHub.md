@@ -33,7 +33,7 @@ Contrairement à une application commerciale comme DropBox, l’envoi de vos mod
 
 Ce qu’il ne faut jamais oublier avant de modifier un fichier, c’est de toujours mettre à jour sa copie de travail afin d’éviter un conflit avec un collègue. Si deux personnes modifient la même ligne, aucun programme ne saura automatiquement décider qui a raison, ces opérations de régulation sont un peu délicates.
 
-[[images/oxygen-commit.png]]
+[[images/oxygen-update.png]]
 
 
 
