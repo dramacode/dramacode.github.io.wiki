@@ -4,6 +4,7 @@ L’idée principale est de comprendre les étapes suivantes :
 * cloner le dépôt sur son ordinateur
 * modifier un fichier et pousser ses modifications sur le serveur
 * tirer les modifications des collègues avant de modifier un fichier
+
 Ce tutoriel ne couvre pas la résolution des conflits d’édition, on vous conseillera au contraire de les éviter au maximum en ne travaillant pas à plusieurs sur le même fichier.
 
 [[images/oxygen-client-svn.png]]
