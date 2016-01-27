@@ -9,14 +9,14 @@ La théorie des genres a une longue histoire que les humanités numériques ne t
           <textClass>
             <keywords>
               <!-- 
-D’autres termes peuvent être librement ajoutés, 
-par exemple pour le lieu où se passe l’histoire, le théâtre de la première,
-cela demande à fixer une liste close de valeurs pour l’attribut @type.
-Le contenu de l’élément est libre, ce qui permet d’enregistrer l’intitulé
-exact voulu par l’auteur.
-L’attribut @subtype permet d’arrêter une liste de valeurs regroupantes pour les
-applications et les analyses.
--->
+    D’autres termes peuvent être librement ajoutés, 
+    par exemple pour le lieu où se passe l’histoire, le théâtre de la première,
+    cela demande à fixer une liste close de valeurs pour l’attribut @type.
+    Le contenu de l’élément est libre, ce qui permet d’enregistrer l’intitulé
+    exact voulu par l’auteur.
+    L’attribut @subtype permet d’arrêter une liste de valeurs regroupantes pour les
+    applications et les analyses.
+    -->
               <term type="genre" subtype="comedy">Comédie ennuyeuse</term>
             </keywords>
           </textClass>
