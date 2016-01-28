@@ -7,12 +7,12 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 # A FAIRE
 
 
-* élément racine <TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">, Paul dit que rien n'est bloquant
+* élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que rien n'est bloquant
 * encodage UTF-8, des outils ne supportent plus l'ISO (éditeur en ligne de GitHub), mais Paul dit que c'est bloquant pour lui
-* <titlePage>(docTitle, docDate, docAuthor, docImprint...), permet de grouper ce qui peut constituer la page de titre d'un epub
+* `<titlePage>`(docTitle, docDate, docAuthor, docImprint...), permet de grouper ce qui peut constituer la page de titre d'un epub
 * @type="acte" => @type="act", si on utilise @type="scene" sans accent, alors on est en anglais
-* <l id="2"> => <l n="2" xml:id="l2">, l'attribut id n'existe plus en TEI P5, l'attribut @xml:id est standard en XML, un parseur détecte automatiquement les doublons
-* <(preface|dedicace|...)> => <div type="$1">
+* `<l id="2">` => `<l n="2" xml:id="l2">`, l'attribut id n'existe plus en TEI P5, l'attribut @xml:id est standard en XML, un parseur détecte automatiquement les doublons
+* `<(preface|dedicace|...)>` => `<div type="$1">`
 
 
 # FAIT
