@@ -12,7 +12,7 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 * `<titlePage>`(docTitle, docDate, docAuthor, docImprint...), permet de grouper ce qui peut constituer la page de titre d'un epub
 * @type="acte" => @type="act", si on utilise @type="scene" sans accent, alors on est en anglais
 * `<l id="2">` => `<l n="2" xml:id="l2">`, l'attribut id n'existe plus en TEI P5, l'attribut @xml:id est standard en XML, un parseur détecte automatiquement les doublons
-* `<(preface|dedicace|...)>` => `<div type="$1">`
+* `<(apostrophe|dedicace|examen|preface...)>` => `<div type="$1">`
 
 
 # FAIT
