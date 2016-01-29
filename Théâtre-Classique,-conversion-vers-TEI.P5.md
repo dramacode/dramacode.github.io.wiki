@@ -4,7 +4,7 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 * graphes de parole et navigations charline
 * scénographie des entrées sorties
 
-# A FAIRE
+# SOUHAITABLE
 
 
 * élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que rien n'est bloquant
@@ -14,6 +14,7 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 * `<l id="2">` => `<l n="2" xml:id="l2">`, l'attribut id n'existe plus en TEI P5, l'attribut @xml:id est standard en XML, un parseur détecte automatiquement les doublons
 * `<(apostrophe|dedicace|examen|preface...)>` => `<div type="$1">`
 
+# PROGRAMMÉ
 
 # FAIT
 
