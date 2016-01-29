@@ -6,3 +6,7 @@ Il est indispensable de maîtriser la desciption de notice nomme [Dublin Code](h
 Il existe un outil simple qui permet de faire une bibliographie personnelle, gratuit mais ne fonctionnant que sur Firefox ou fonctionnant séparémment : [Zotero](https://www.zotero.org/).
 
 Ce sujet est réputé très technique et particulièrement abtrait.
+
+# OBVIL
+
+Sans engager toute la communauté Dramacode, l’OBVIL essaie que toutes les métadonnées utiles à des traitements soient contenues dans le [`<teiHeader>`](http://www.tei-c.org/release/doc/tei-p5-doc/fr/html/ref-teiHeader.html), afin de distinguer ce qui est écrit et ce qui est su. Ainsi par exemple, le nom de l’imprimeur ou le lieu de première représentation peuvent être connus, mais pas imprimés. Ce sont des informations littéraires très importantes, mais il ne faudrait pas qu’un éditeur soit trop interventionniste et par exemple introduise des mentions contemporaines dans une page de titre historique. Le `<teiHeader>` est un lieu privilégié pour enregistrer tous ces champs d’information pour les traitements.
