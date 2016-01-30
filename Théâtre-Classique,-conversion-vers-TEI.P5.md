@@ -17,4 +17,7 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 # PROGRAMMÉ
 
 # FAIT
+* élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que rien n'est bloquant
+
+# LIVRAISON
 
