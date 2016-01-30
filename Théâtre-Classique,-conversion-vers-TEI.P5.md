@@ -6,7 +6,6 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 
 # SOUHAITABLE
 
-
 * élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que rien n'est bloquant
 * encodage UTF-8, des outils ne supportent plus l'ISO (éditeur en ligne de GitHub), mais Paul dit que c'est bloquant pour lui
 * `<titlePage>`(docTitle, docDate, docAuthor, docImprint...), permet de grouper ce qui peut constituer la page de titre d'un epub
@@ -16,8 +15,16 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 
 # PROGRAMMÉ
 
-# FAIT
-* élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que rien n'est bloquant
+# EN COURS
 
-# LIVRAISON
+* encodage UTF-8, des outils ne supportent plus l'ISO (éditeur en ligne de GitHub), mais Paul dit que qu'il ssouffre mais qu'il le fait
+
+
+# FAIT
+
+* élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que c'est fait
+* @type="acte" => @type="act", si on utilise @type="scene" sans accent, alors on est en anglais
+* `<(apostrophe|dedicace|examen|preface...)>` => `<div type="$1">`
+
+# LIVR&Eacute;
 
