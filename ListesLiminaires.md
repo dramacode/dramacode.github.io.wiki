@@ -135,13 +135,16 @@ Inséré à l'intérieur de l'élément `castList`, l'élément `listPerson` ne 
     	* `"O"`	
     	* `"N"`	
     	* `"U"`	
-    * `@role` (optionnel).  :    
+    * `@role` (optionnel)
 
 		Séparés par des espaces
+	
+	* `@change` (s'applique uniquement aux identités successives)	
+  		* id de la partie de la pièce (acte, scène, vers, etc.) au début de laquelle cette identité remplace l'identité précédente.
 		
 	* `@xml:id`
 		* `id du personnage` + `-` + `valeur de @age` + `-` + `valeur de @sex` + `-` + `valeur de @role` (sans les espaces)
-    * `@select`
+    * `@corresp`
     	* id du personnage qui possède cette identité, définie dans `//castList/listPerson/person/@xml:id`
 		
 ####`listRelation`
