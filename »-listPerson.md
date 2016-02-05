@@ -24,7 +24,7 @@ Cardinalités
 ###Exemple
 
 ```XML
-  <div2 type="scene" xml:id="IV05">
+  <div type="scene" xml:id="IV05">
     <head>Scène V</head>
     <stage>Tartuffe, Elmire, Orgon
       <listPerson type="configuration">
@@ -43,6 +43,7 @@ Cardinalités
       <l n="1387" xml:id="l1387">On m’a dit qu’en ce lieu vous me vouliez parler.</l>
     </sp>
     <!-- ... -->
+  </div>
 ```	
 
 ### Éléments utilisés
