@@ -2,9 +2,13 @@
 
 ## obligatoire ou optionnel ?
 
+Le système d’étiquetage doit permettre à plusieurs systèmes de trouver les catégories dont il a besoin sans embêter les autres. 
+
 Théâtre classique : la liberté d'expression dans le cadre des données informatiques rend vite un catalogue inexploitable. 
 
 OBVIL : ce qu’on ne sait pas, il faut le taire (Wittgenstein). La catégorisation obligatoire ne fait que manifester les limites des catégories, et alourdit le travail. Ne marquer que ce qui est utile au moment où l’on s’en sert, et où l’on peut vérifier l’information. Cela évite les discussions théologiques sur le sexe des anges (inconnu ? non applicable ? ou mauvaise question ?). Les étiquettes n’essaient pas de dire ce qu’un personnage est, mais comment il est par rapport aux entres dans l’univers de sa fiction.
+
+
 
 ## @sex
 
