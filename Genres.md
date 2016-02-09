@@ -26,6 +26,7 @@ La question simple à résoudre, c’est de spécifier où inscrire cette inform
     </TEI>
 
 Commentaire Ioana Galleron
+
 "Term" est, effectivement, le moyen le plus économique pour ajouter cette information dans les textes encodés. 
 Je me demande du coup s'il faudrait ajouter "term" aussi dans l'encodage des titres, où on a souvent
 
