@@ -2,8 +2,16 @@ Sur Théâtre Classique, la numérotation des vers d'un prologue se prolonge en 
 
 Est-ce utile de poser des identifiants sur tous les composants textuels d’une pièce de théâtre ?
 
-IG: Sur les projets anglais que j'ai regardés, j'ai toujours trouvé des numérotations en continu. C'est assez lourd si on donne un xml:id à chaque vers. La question est: en avons-nous besoin pour la recherche, pour les références? Intuitivement, je tends à dire que oui, mais n'ayant pas vu d'usages d'xml:id, je garde une réserve.
+IG
 
+//Sur les projets anglais que j'ai regardés, j'ai toujours trouvé des numérotations en continu. Mon sentiment est qu'on peut faire deux choses: utiliser n pour le nombre de vers depuis le début de la pièce (donc en continu) et des xml:id différenciés pour la numérotation des vers dans le prologue, le corps de la pièce et l'épilogue.
+
+Exemple
+
+``<l n="13" xml:id="P02-13">``: ce qui se lit "vers 13 depuis le début de la pièce et 13e vers du prologue" (à ce sujet, pourquoi désigner prologue par a et épilogue par z, et non pas par P et E, plus intuitifs? Ceci d'autant plus que la TEI propose des div spéciales "prologue" et "épilogue", et que j'ai demandé à Lou Burnard s'il n'était pas possible de créer aussi une div "interlude")
+``<l n="231" xml:id="l3">``: ce qui se lit comme 231 vers depuis le début de la pièce et 2e vers de la pièce proprement dite.
+
+//
 S’il s’agissait de les poser à la main, le profit ne vaudrait pas la peine, mais il s’agit ici de fixer des règles automatisables pour qu’un programme puisse étiqueter les composants textuels. Quelques avantages :
 
  * Automatisation — Assurer un patron consistant d’identification permet d’automatiser la transformation d’une référence en identifiant (ex : Acte III scène 4 => III04)
