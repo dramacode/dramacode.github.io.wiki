@@ -29,7 +29,7 @@ Commentaire Ioana Galleron
 "Term" est, effectivement, le moyen le plus économique pour ajouter cette information dans les textes encodés. 
 Je me demande du coup s'il faudrait ajouter "term" aussi dans l'encodage des titres, où on a souvent
 
-<title type="desc">Comédie</title>
+``<title type="desc">Comédie</title>``
 
 Plus fondamentalement, je me demande s'il faut passer beaucoup de temps sur cette question, non pas parce qu'elle serait difficile à résoudre (elle l'est, très certainement!), mais parce qu'en s'y essayant on reste peut-être prisonniers d'un mode de réflexion tributaire des catégories classiques. 
 
