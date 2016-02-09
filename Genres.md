@@ -27,7 +27,12 @@ La question simple à résoudre, c’est de spécifier où inscrire cette inform
 
 Commentaire Ioana Galleron
 "Term" est, effectivement, le moyen le plus économique pour ajouter cette information dans les textes encodés. 
-Je me demande du coup s'il faudrait ajouter "term" aussi dans l'encodage des titres, où on a souvent <title type="desc">Comédie</title>
+Je me demande du coup s'il faudrait ajouter "term" aussi dans l'encodage des titres, où on a souvent
+
+<title type="desc">Comédie</title>
+
 Plus fondamentalement, je me demande s'il faut passer beaucoup de temps sur cette question, non pas parce qu'elle serait difficile à résoudre (elle l'est, très certainement!), mais parce qu'en s'y essayant on reste peut-être prisonniers d'un mode de réflexion tributaire des catégories classiques. 
+
 En effet, chercher à corréler genre littéraire et sexes suppose une définition du premier indépendante de la présence des seconds; c'est effectivement le cas dans les théories traditionnelles du théâtre, où le genre dépend de la condition des personnages (rois et princes vs. "particuliers"), et non pas de leur sexe. Or, d'une part il se peut qu'on puisse démontrer que la proportion hommes/ femmes est définitoire pour une tragédie vs. une comédie (c'est peut-être un truisme, ou un non-sens, mais à voir...), et d'autre part il ne faut pas oublier que ces théories traditionnelles sont situées dans un certain contexte, dans un certain espace idéologique, où l'entrée par le sexe n'est pas importante. Est-ce que grâce aux DH on ne peut pas envisager des redéfinitions, de nouvelles catégories, en fonction de nouvelles récurrences observables par distant reading, comme sexe+ retournements de situation+changements de lieu, etc? Les noms de ces catégories seraient à inventer, et se posera la question des raisons de leur existence, car il ne suffit pas d'observer, il faut faire des hypothèses quant à la raison d'existence de l'observé. Mais tout le travail du critique littéraire n'est-il pas de trouver de nouveaux "motifs dans le tapis", puis de s'interroger sur les raisons d'existence de ces motifs?
+
 A-t-on le droit de procéder ainsi, avec des catégories étrangères à la période envisagée? Mais... pourquoi pas? On l'a toujours fait, et pour de bien plus mauvaises raisons; j'en sais quelque chose à propos de la "comédie de moeurs", désignée ainsi par pur impressionnisme et moralisation oblige.
