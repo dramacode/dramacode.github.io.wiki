@@ -4,7 +4,7 @@
 
 Inséré à l'intérieur de l'élément `castList`, l'élément `listPerson` ne se substitue pas à la liste liminaire des personnages (`castItem`) telle qu'elle est imprimée. Il la complète, et permet 
 
-  * de décrire les propriétés (âge, sexe, rôle) des différents personnages de la pièces, là où les attributs des éléments `role` contenus dans les `castItem` ne permettent pas préciser la propriété décrite (si l'on utilise un attribut `@rend` global), ou enfreignent le schéma TEI (si l'on utilise un attribut pour chaque propriété)
+  * de décrire les propriétés (âge, sexe, rôle) des différents personnages de la pièces, là où les attributs des éléments `role` contenus dans les `castItem` ne permettent pas préciser la propriété décrite (si l'on utilise un attribut `@rend` global), ou "enfreignent" le schéma TEI (si l'on utilise un attribut pour chaque propriété)
   * de définir les différentes identités sous lesquelles un même personnage peut se présenter
   * de décrire les relations entre les personnages au sein de l'intrigue.
   
