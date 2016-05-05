@@ -8,6 +8,8 @@ La personne encodant un texte de théâtre en XML suivant la DTD TEI doit faire 
 
 Les propositions suivantes n’engagent pas toute la communauté dramacode mais conduisent les projets d’édition de l’OBVIL (ainsi que la bibliothèque dramatique du CELLF). Il ne s’agit pas d’une doctrine littéraire mais de propositions assez cohérentes pour être mémorables, comme une grammaire que l’on parle sans besoin de la remettre en cause à chaque phrase.
 
+[Remarque PF : Qui est OBVIL ? Est ce que les prposotions OBVIL ont fait l'objet de décisions formelles par un comiét adhoc. Sinon il convient de signer avec ses initiales.]
+
 Nous accordons aux types de didascalies distinguées par Wikipedia, en conséquence d’une définition plus large. Un texte imprimé de théâtre s’adresse d’abord à une troupe de théâtre. Une didascalie est tout ce qui est écrit, qui ne se prononce pas, et qui n’est pas autre chose (page de titre, préface…). De cette définition négative il résulte que beaucoup de composants textuels sont des didascalies, correspondant à plus d’un élément XML/TEI :
 
 * La distribution ou liste de personnages en tête de pièce [`<castList>`](http://www.tei-c.org/release/doc/tei-p5-doc/fr/html/ref-castList.html) est une didascalie à destination de la troupe pour annoncer les rôles, emplois, et relations. La dramaturgie automatique a besoin de cette information, de manière plus précise et plus structurée.
