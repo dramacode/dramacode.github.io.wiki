@@ -37,3 +37,65 @@ Plus fondamentalement, je me demande s'il faut passer beaucoup de temps sur cett
 En effet, chercher à corréler genre littéraire et sexes suppose une définition du premier indépendante de la présence des seconds; c'est effectivement le cas dans les théories traditionnelles du théâtre, où le genre dépend de la condition des personnages (rois et princes vs. "particuliers"), et non pas de leur sexe. Or, d'une part il se peut qu'on puisse démontrer que la proportion hommes/ femmes est définitoire pour une tragédie vs. une comédie (c'est peut-être un truisme, ou un non-sens, mais à voir...), et d'autre part il ne faut pas oublier que ces théories traditionnelles sont situées dans un certain contexte, dans un certain espace idéologique, où l'entrée par le sexe n'est pas importante. Est-ce que grâce aux DH on ne peut pas envisager des redéfinitions, de nouvelles catégories, en fonction de nouvelles récurrences observables par distant reading, comme sexe+ retournements de situation+changements de lieu, etc? Les noms de ces catégories seraient à inventer, et se posera la question des raisons de leur existence, car il ne suffit pas d'observer, il faut faire des hypothèses quant à la raison d'existence de l'observé. Mais tout le travail du critique littéraire n'est-il pas de trouver de nouveaux "motifs dans le tapis", puis de s'interroger sur les raisons d'existence de ces motifs?
 
 A-t-on le droit de procéder ainsi, avec des catégories étrangères à la période envisagée? Mais... pourquoi pas? On l'a toujours fait, et pour de bien plus mauvaises raisons; j'en sais quelque chose à propos de la "comédie de moeurs", désignée ainsi par pur impressionnisme et moralisation oblige.
+
+Commentaire Paul Fièvre
+
+La problématiquqe des genres est délicate. Pour lever la difficulté, il faut séparer la notion entre genre endogène (celui affiché ou revendiqué) et genre exogène (celui de la critique) -> Voir (SCHEAEFFER Jean Marie .- Qu'est ce qu'un genre littéraire ? , Paris, Editions du Seuil, Poétique, 1989). Si le genre endogène est aisé à repérer puisqu'il est inscrit sur l'original. 
+
+Proposition pour Berénice de Corneille : 
+* <genre type="endogene">Comédie héroïque</note>
+* <genre type="exogène">Tragédie</note>   
+
+Une typologie des genres exogènes est à établir. Pour éviter l'aporie d'une typologie sans cesse remise en cause et une querelle avec la critique universitaire voire une excommunication, il conviendrait de limiter les libellé à une courte liste (< 30 occurences).
+En s'appuyant très simplement sur SCHMIDT, VIALA.- Savoir Livre, Paris, Didier, 1982, les termes suivants sont à exclure : "classique", "baroque", "galant", précieux", "romantique", "de boulevard", "de gare", "réaliste","engagé", "surréaliste", "symbioliste", sujets à discussion car relavant de courant littéraires.
+
+Dans les genres, il y a ceux qui relèvent de critères formels et ceux qui relèvent de sujet. 
+Voici la liste des genres : 
+* autobiographie
+* ballade
+* calligramme
+* chanson
+* chanson de geste
+* comédie
+* comptine
+* conte
+* discours
+* drame
+* élégie
+* épopée
+* essai
+* fable
+* farce
+* Histoire
+* hymne
+* journal
+* lettre
+* manifeste
+* maxime
+* mythe
+* nouvelle
+* ode
+* pamphlet
+* pastiche
+* récit
+* roman
+* satire
+* sonnet
+* tragédie
+
+Cette liste peut être considérée comme le niveau I. Que l'on peut sous spécifier, par cxemple : Comédie; larmoyante, Comédie; proverbe.
+
+Toujours dans le même ouvrage, on partle de types de textes de deux ordres :+1: 
+* Domaine de signification
+** récit
+** discours
+** poésie
+* Formes
+** vers vs prose vs mixte
+** longs vs brefs
+** subdivisés en unités
+** ordre du propos obnligatoire
+* Spécifications
+** selon les sujets (moeurs, apprentissage, aventures)
+** selon les fonctions (infomer, représenter, spéculer, affirmer ...)
+** selon les registres (comique, tragique, fantastique, onirique ...)
