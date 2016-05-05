@@ -1,6 +1,7 @@
 #Genre d’une pièce
 
-La théorie des genres a une longue histoire que les humanités numériques ne trancheront pas. Il est indispensable d’enregistrer l’intitulé tel que l’auteur l’indique sur le livre imprimé, mais, on observe que derrière l’apparente variété ([jusqu’à 80](http://cesar.org.uk/cesar2/titles/index.php)), les genres les plus massivement représentés sont [la tragédie et la comédie](http://theatre-classique.fr/pages/programmes/tableauCroise.php?l=genre&c=vers), d’autant plus si la tragi-comédie est ramenée à la tragédie, ou la farce à la comédie. [IG: absolument d'accord; je ne sais pas d'où viennent les 80 catégories de CESAR, mais pour beaucoup je subodore qu'il s'agit de créations des auteurs du site, inférées certes à partir des pièces, mais non pas proposées par les dramaturges.]
+La théorie des genres a une longue histoire que les humanités numériques ne trancheront pas. Il est indispensable d’enregistrer l’intitulé tel que l’auteur l’indique sur le livre imprimé, mais, on observe que derrière l’apparente variété ([jusqu’à 80](http://cesar.org.uk/cesar2/titles/index.php)), les genres les plus massivement représentés sont [la tragédie et la comédie](http://theatre-classique.fr/pages/programmes/tableauCroise.php?l=genre&c=vers), d’autant plus si la tragi-comédie est ramenée à la tragédie, ou la farce à la comédie. [IG: absolument d'accord; je ne sais pas d'où viennent les 80 catégories de CESAR, mais pour beaucoup je subodore qu'il s'agit de créations des auteurs du site, inférées certes à partir des pièces, mais non pas proposées par les dramaturges.][PF La typologie de César est empirique issué des dictionnaires (Leris, PArfaict) qui ont servis à constituer le corpus, A véridfier auprès de GF].
+
 La question simple à résoudre, c’est de spécifier où inscrire cette information dans un fichier XML/TEI.P5. Le vrai problème vient ensuite, c’est d’arrêter une liste de termes si possible close pour rapprocher les genres proches, notamment lorsque l’on veut faire des statistiques comparées (ex : proportion des sexes selon les genres).
 
     <!-- Enregistrer le genre d’une pièce dans le <teiHeader> d’un fichier XML/TEI.P5  -->
@@ -87,15 +88,17 @@ Cette liste peut être considérée comme le niveau I. Que l'on peut sous spéci
 
 Toujours dans le même ouvrage, on partle de types de textes de deux ordres :+1: 
 * Domaine de signification
-** récit
-** discours
-** poésie
+1. récit
+2. discours
+3. poésie
 * Formes
-** vers vs prose vs mixte
-** longs vs brefs
-** subdivisés en unités
-** ordre du propos obnligatoire
+1.  vers vs prose vs mixte
+2.  longs vs brefs
+3.  subdivisés en unités
+4.  ordre du propos obnligatoire
 * Spécifications
-** selon les sujets (moeurs, apprentissage, aventures)
-** selon les fonctions (infomer, représenter, spéculer, affirmer ...)
-** selon les registres (comique, tragique, fantastique, onirique ...)
+1.  selon les sujets (moeurs, apprentissage, aventures)
+2.  selon les fonctions (infomer, représenter, spéculer, affirmer ...)
+3.  selon les registres (comique, tragique, fantastique, onirique ...)
+
+Le sujet est vaste. Le site Théâtre classique n'a retenu que le genre endogène. 
