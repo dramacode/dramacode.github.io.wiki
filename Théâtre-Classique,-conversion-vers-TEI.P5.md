@@ -13,18 +13,13 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 * `<l id="2">` => `<l n="2" xml:id="l2">`, l'attribut id n'existe plus en TEI P5, l'attribut @xml:id est standard en XML, un parseur détecte automatiquement les doublons
 * `<(apostrophe|dedicace|examen|preface...)>` => `<div type="$1">`
 
-# PROGRAMMÉ
-
-# EN COURS
+# FAIT 
 
 * encodage UTF-8, des outils ne supportent plus l'ISO (éditeur en ligne de GitHub), mais Paul dit que qu'il ssouffre mais qu'il le fait
-
-
-# FAIT
-
 * élément racine `<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="fr">`, Paul dit que c'est fait
 * @type="acte" => @type="act", si on utilise @type="scene" sans accent, alors on est en anglais
 * `<(apostrophe|dedicace|examen|preface...)>` => `<div type="$1">`
 
 # LIVR&Eacute;
-
+Tout est livré avec des révision sur les attributs des castItems.
+Exception fait de xmlId.
