@@ -15,6 +15,7 @@ OBVIL : ce qu’on ne sait pas, il faut le taire (Wittgenstein). La catégorisat
 ### Théâtre classique
 
 Paul Fièvre a depuis longtemps appliqué sa doctrine à une très large échelle en ajoutant un attribut `@civil` aux `<role>` dans une `<castList>`. Valeurs {M, F, G} masculin, féminin, groupe. Y compris pour les dieux et allégories. Les demi-dieux sont qualifiés en humain (à discuter). La Renommée et La Guerre sont féminins.... Nota : Le neutre n'existe pas car il n'est pas présent en langue. Exemples de groupes :"archers, peuple, soldats, bergers "... Le groupe est neutre car il peut être délicat de se prononcer pour plusieurs cas.
+L'attibut @civil a été converti en @sex avec ISO 5218:1977 Échange d'information -- Représentation des sexes humains ; 0 indique "inconnu" ; 1 indique "masculin" ; 2 indique "féminin" ; et 9 indique "ne s'applique pas", fin avril 2016, afin de se conformer à l'OBVIL.
 
 ### OBVIL
 
@@ -28,6 +29,8 @@ Les valeurs 0 et 9 sont peu intéressantes pour l’analyse, le principe le plus
 ### Théâtre classique
 
 Valeurs {E,A,V} Enfant, Adulte, Vieux. Les dieux sont tous adultes y compris Amour et Chérubin. Il y a très très peu de vieux et d'enfants. Il faudra étudier la valeur "Jeune" entre Adulte et Enfant mais la difficulté est de qualifier le jeune: exemple un jeune n'est plus un enfant mais un parent est présent dans la castList.
+Theatre classique a revu, fin avril 2016, ses quatre valeurs : E pour Enfant, J pour Jeune, A Adulte (valeur par défaut), V Vieux. 
+Les valeurs sont extraites du libellé <role> ou déduites de la situation du <role> : Don rodrigue et Chimène sont "jeunes" leurs pères sont sur scène. Les deux pères ont une différence d'age notoire sans qu'on puisse la quatifier. L'adulte est une personne en responsabilité socime et/ou professionnelle, Le jeune est en passe de dévenir un adulte par un mariage, un combat, une prise de fonction. Le vieux et l'enfant sont usuellement mentionnés comme tels. [PF]   
 
 ### OBVIL
 
@@ -39,9 +42,10 @@ Adulte est une valeur par défaut qu’il n’est pas nécessaire de préciser, 
 
 @type – valeurs {H,D,A, F} Humain, Dieu, Allégorie. Cette liste est finie mais il manque une entrée pour Animal. Nota : on peut se chamailler sur Allégorie et Personnification. "F" pour fantôme et Ombre.
 
-@statut (statut social) – valeurs : liste non finie. Usuellement ce qui est porté dans la description du rôle. Princesse et Prince sont libellés "prince" car le sexe les distingue. Empereur et roi sont distingués, le libellé "souverain" plus générique n'est pas employé. La femme d'un roi est "roi" aussi, la femme d'un empereur est "empereur". Il y a des entrées pour confidente et confident, qui sont donc à aligner. Pour les bourgeois, le métier est noté quand il est connu sinon c'est le générique "bourgeois" : certaines corporations sont intéressantes à remarquer comme notaire, médecin, commerçant, commissaire, exempt, avocat, paysan. Pour les nobles, le rang de noblesse est noté sinon c'est "aristocrate". La gente des domestiques sont représentés par un nombre importants de valeurs distinctes : laquais, valet, domestique, page (hmm! c'est un noble parfois), esclave, confident, femme de chambre (...). Il y a aussi la problématique de la soldatesque : de soldat et archer, à officier, lieutenant, capitaine, commandeur, général. Le libellé "sergent" est problématique : soldat et officier de justice. Les CSP de l'INSEE, on oublie.
+@statut (statut social) – valeurs : liste non finie. Usuellement ce qui est porté dans la description du rôle. Princesse et Prince sont libellés "prince" car le sexe les distingue. Empereur et roi sont distingués, le libellé "souverain" plus générique n'est pas employé. La femme d'un roi est "roi" aussi, la femme d'un empereur est "empereur". Il y a des entrées pour confidente et confident, qui sont donc à aligner. Pour les bourgeois, le métier est noté quand il est connu sinon c'est le générique "bourgeois" : certaines corporations sont intéressantes à remarquer comme notaire, médecin, commerçant, commissaire, exempt, avocat, paysan. Pour les nobles, le rang de noblesse est noté sinon c'est "aristocrate". La gente des domestiques sont représentés par un nombre importants de valeurs distinctes : laquais, valet, domestique, page (hmm! c'est un noble parfois), esclave, confident, femme de chambre (...). Il y a aussi la problématique de la soldatesque : de soldat et archer, à officier, lieutenant, capitaine, commandeur, général. Le libellé "sergent" est problématique : soldat et officier de justice. Les CSP contemporaines n'ont pas de pertinence.
 
-@stat_amour (statut amoureux)  – valeurs {néant, NULL, amoureux, <nom du personnage>}. Attribut aux contour et emploi instable. Exemple, dans Iphigénie doit on noter que Clytemnestre et mariée avec Agamemnon car la nature de leur relation a un fort impact sur l'action, idem pour Tartuffe et Le Malade imaginaire. D'un autre côté, le mariage est-il un statut amoureux ? Le statut marital n'est donc pas pris en charge en tant que tel. Dans les comédies, cela est important car il y a pas mal de jeune veuves et de vieux veufs. Georges, qui est notre {masculin, humain,commandeur, adulte non vieux} doit prendre position.
+@stat_amour (statut amoureux)  – valeurs {néant, NULL, amoureux, <nom du personnage>}. Attribut aux contours et d'un emploi non stabilisé. Exemple, dans Iphigénie doit on noter que Clytemnestre et mariée avec Agamemnon car la nature de leur relation a un fort impact sur l'action, idem pour Tartuffe et Le Malade imaginaire. D'un autre côté, le mariage est-il un statut amoureux ? Le statut marital n'est donc pas pris en charge en tant que tel. Dans les comédies, cela est important car il y a pas mal de jeune veuves et de vieux veufs. Georges, qui est notre {masculin, humain,commandeur, adulte non vieux} doit prendre position.
+
 
 ### OBVIL
 
