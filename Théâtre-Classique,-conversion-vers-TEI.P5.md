@@ -21,5 +21,5 @@ Le corpus Théâtre Classique de Paul Fièvre est homgène, mais avec de l'histo
 * `<(apostrophe|dedicace|examen|preface...)>` => `<div type="$1">`
 
 # LIVR&Eacute;
-Tout est livré avec des révision sur les attributs des castItems.
+Tout est livré avec des révision sur les attributs des castItems. (PF le 30 avril 2016)
 Exception fait de xmlId.
