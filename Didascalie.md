@@ -17,3 +17,6 @@ Nous accordons aux types de didascalies distinguées par Wikipedia, en conséque
 * Les noms de personnages en tête de réplique [`<speaker>`](http://www.tei-c.org/release/doc/tei-p5-doc/fr/html/ref-speaker.html) sont des didascalies, raison qui justifie TEI de ne pas y autoriser [`<stage>`](http://www.tei-c.org/release/doc/tei-p5-doc/fr/html/ref-stage.html) (comme on ne peut pas mettre un paragraphe dans un paragraphe). Il en résulte que les mots qui ne sont pas des noms de personnage ont le même statut de didascalie, les distinctions ne sont que typographiques.
 <br/>`<speaker>Pipi <hi rend="i">et</hi> quatorze, <hi rend="i">riant</hi></speaker>`
 
+# Commentaire P. Fièvre
+
+Tout n'est pas didascalie, au risque de finir par considérer, le titre comme une didascalie. Concernant le didascalie, on peut s'appuyer sur la typologie de Michel Vinaver [Lire](http://www.theatre-contemporain.net/images/upload/pdf/f-279-4a51c2263fec5.pdf) qui a le mérite d'être issue d'un auteur. La didasclaie a fait l'objet d'une thèse de Nada Saleh [Lire de bref résumé](http://www.theses.fr/2003TOU20035). Véronique Lachert a aussi écrit sur les didascalie de Rotrou [Lire en ligne](http://www.cairn.info/revue-litteratures-classiques1-2007-2-page-159.htm). Sandrine Berregard a étudié celle de Corneille [Lire en ligne](http://www.cairn.info/revue-dix-septieme-siecle-2005-2-page-227.htm).
