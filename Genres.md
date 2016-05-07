@@ -41,13 +41,13 @@ A-t-on le droit de procéder ainsi, avec des catégories étrangères à la pér
 
 Commentaire Paul Fièvre
 
-La problématiquqe des genres est délicate. Pour lever la difficulté, il faut séparer la notion entre genre endogène (celui affiché ou revendiqué) et genre exogène (celui de la critique) -> Voir (SCHEAEFFER Jean Marie .- Qu'est ce qu'un genre littéraire ? , Paris, Editions du Seuil, Poétique, 1989). Si le genre endogène est aisé à repérer puisqu'il est inscrit sur l'original. 
+La problématique des genres est délicate. Pour lever la difficulté, il faut séparer la notion entre genre endogène (celui affiché ou revendiqué) et genre exogène (celui de la critique) -> Voir (SCHEAEFFER Jean Marie .- Qu'est ce qu'un genre littéraire ? , Paris, Editions du Seuil, Poétique, 1989 [Lire](http://revue.de.livres.free.fr/cr/schaeffer.pdf)). Le genre endogène est aisé à repérer puisqu'il est inscrit sur l'original. 
 
 Proposition pour Berénice de Corneille : 
 * <genre type="endogene">Comédie héroïque</note>
 * <genre type="exogène">Tragédie</note>   
 
-Une typologie des genres exogènes est à établir. Pour éviter l'aporie d'une typologie sans cesse remise en cause et une querelle avec la critique universitaire voire une excommunication, il conviendrait de limiter les libellé à une courte liste (< 30 occurences).
+Par contre, une typologie des genres exogènes est à établir. Pour éviter l'aporie d'une typologie sans cesse remise en cause et une querelle avec la critique universitaire voire une excommunication, il conviendrait de limiter les libellé à une courte liste (< 30 occurences).
 En s'appuyant très simplement sur SCHMIDT, VIALA.- Savoir Livre, Paris, Didier, 1982, les termes suivants sont à exclure : "classique", "baroque", "galant", précieux", "romantique", "de boulevard", "de gare", "réaliste","engagé", "surréaliste", "symbioliste", sujets à discussion car relavant de courant littéraires.
 
 Dans les genres, il y a ceux qui relèvent de critères formels et ceux qui relèvent de sujet. 
