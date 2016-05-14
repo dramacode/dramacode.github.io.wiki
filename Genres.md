@@ -1,6 +1,6 @@
 #Genre d’une pièce
 
-La théorie des genres a une longue histoire que les humanités numériques ne trancheront pas. Il est indispensable d’enregistrer l’intitulé tel que l’auteur l’indique sur le livre imprimé, mais, on observe que derrière l’apparente variété ([jusqu’à 80](http://cesar.org.uk/cesar2/titles/index.php)), les genres les plus massivement représentés sont [la tragédie et la comédie](http://theatre-classique.fr/pages/programmes/tableauCroise.php?l=genre&c=vers), d’autant plus si la tragi-comédie est ramenée à la tragédie, ou la farce à la comédie. [IG: absolument d'accord; je ne sais pas d'où viennent les 80 catégories de CESAR, mais pour beaucoup je subodore qu'il s'agit de créations des auteurs du site, inférées certes à partir des pièces, mais non pas proposées par les dramaturges.][PF La typologie de César est empirique issué des dictionnaires (Leris, PArfaict) qui ont servis à constituer le corpus, A véridfier auprès de GF].
+La théorie des genres a une longue histoire que les humanités numériques ne trancheront pas. Il est indispensable d’enregistrer l’intitulé tel que l’auteur l’indique sur le livre imprimé, mais, on observe que derrière l’apparente variété ([jusqu’à 80](http://cesar.org.uk/cesar2/titles/index.php)), les genres les plus massivement représentés sont [la tragédie et la comédie](http://theatre-classique.fr/pages/programmes/tableauCroise.php?l=genre&c=vers), d’autant plus si la tragi-comédie est ramenée à la tragédie, ou la farce à la comédie. [IG: absolument d'accord; je ne sais pas d'où viennent les 80 catégories de CESAR, mais pour beaucoup je subodore qu'il s'agit de créations des auteurs du site, inférées certes à partir des pièces, mais non pas proposées par les dramaturges.][PF La typologie de César est empirique issué des dictionnaires (Leris, Parfaict) qui ont servis à constituer le corpus, A vérifier auprès de GF].
 
 La question simple à résoudre, c’est de spécifier où inscrire cette information dans un fichier XML/TEI.P5. Le vrai problème vient ensuite, c’est d’arrêter une liste de termes si possible close pour rapprocher les genres proches, notamment lorsque l’on veut faire des statistiques comparées (ex : proportion des sexes selon les genres).
 
@@ -26,7 +26,7 @@ La question simple à résoudre, c’est de spécifier où inscrire cette inform
       </teiHeader>
     </TEI>
 
-Commentaire Ioana Galleron
+##Commentaire Ioana Galleron
 
 "Term" est, effectivement, le moyen le plus économique pour ajouter cette information dans les textes encodés. 
 Je me demande du coup s'il faudrait ajouter "term" aussi dans l'encodage des titres, où on a souvent
@@ -39,7 +39,7 @@ En effet, chercher à corréler genre littéraire et sexes suppose une définiti
 
 A-t-on le droit de procéder ainsi, avec des catégories étrangères à la période envisagée? Mais... pourquoi pas? On l'a toujours fait, et pour de bien plus mauvaises raisons; j'en sais quelque chose à propos de la "comédie de moeurs", désignée ainsi par pur impressionnisme et moralisation oblige.
 
-# Commentaire Paul Fièvre
+##Commentaire Paul Fièvre
 
 La problématique des genres est délicate. Pour lever la difficulté, il faut séparer la notion entre genre endogène (celui affiché ou revendiqué) et genre exogène (celui de la critique) -> Voir (SCHEAEFFER Jean Marie .- Qu'est ce qu'un genre littéraire ? , Paris, Editions du Seuil, Poétique, 1989 [Lire](http://revue.de.livres.free.fr/cr/schaeffer.pdf)). Le genre endogène est aisé à repérer puisqu'il est inscrit sur l'original. 
 
