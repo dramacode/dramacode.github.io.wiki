@@ -1,9 +1,9 @@
-#Configurations
+# Configurations
 
 Par Marc Douguet
 
-##Liste des personnages présents
-###Utilité
+## Liste des personnages présents
+### Utilité
 L’entrée et la sortie d’un personnage ne correspond pas toujours à un changement de scène dans le texte imprimé. Il est donc nécessaire de définir des unités de niveau inférieur. Une *configuration* est une partie d’un texte dramatique qui ne contient aucun mouvement d’entrée ou de sortie du plateau, et se définit par la liste des personnages qui sont présents durant cet intervalle. On distinguera les configurations successives en insérant un élément `listPerson` à chaque fois qu’un personnage entre ou sort, même si ce mouvement correspond à un changement de scène.
 
 On considérera également qu'il y a une nouvelle configuration quand les mêmes personnages restent sur le plateau, mais que leur relation change (personnage caché qui apparaît,  personnage endormi qui se réveille, ou inversement, etc.).
@@ -21,7 +21,7 @@ Cardinalités
 * `+` : obligatoire répétable (1 à n)
 * `*` : optionnel répétable (0 à n)
   
-###Exemple
+### Exemple
 
 ```XML
   <div type="scene" xml:id="IV05">
@@ -48,7 +48,7 @@ Cardinalités
 
 ### Éléments utilisés
 
-####`<listPerson type="configuration">`
+#### `<listPerson type="configuration">`
 
 Une configuration `<listPerson>` est en général l’interprétation d’une didascalie. Dans l’idéal, ou pourrait la considérer comme une note structurée interprétant l’effet de la didascalie sur l’état de la scène, aussi, on tentera de toujours les contenir dans un `<stage>`. Ces didascalies peuvent apparaître à tous les niveaux, en ordre de fréquence :
  * `div[@type='scene']/stage[1]` – didascalie de scène listant les personnages 
@@ -67,14 +67,14 @@ Si une configuration est nécessaire alors que le texte ne comporte pas de didas
 * `?` `listRelation`, cf. plus bas.
 
                 
-####`listPerson[@type='configuration']/listPerson[@type='group']`
+#### `listPerson[@type='configuration']/listPerson[@type='group']`
 
  * `@type="group"` – Cet attribut obligatoire facilite le travail des applications. 
  * `?` `@xml:id` 
  * `?` `@role` – Définit l'endroit du plateau où se trouve le groupe de personnages.
  * `?` `<person>` – Un ou plusieurs personnages appartenant à ce groupe.
 
-####`<person>`
+#### `<person>`
 
 Un personnage, toujours dans un élément `<listPerson>`.
 
@@ -92,7 +92,7 @@ Un personnage, toujours dans un élément `<listPerson>`.
   * `"absent"` – Indique qu'un personnage est absent du plateau alors qu'un personnage croit qu'il s'y trouve toujours (permet de décrire une *liaison d'absence*).
 * `?` `@copyOf` (optionnel) – id de l’identité sous laquelle apparaît le personnage (déguisé, travesti, etc.), défini dans `//castList[1]/listPerson/listPerson[@type="alternative-identities|successive-identities"/person/@xml:id` (cf. le wiki `Relations.md`). 
 
-####`<listRelation>`
+#### `<listRelation>`
 
 Dans un `<listPerson>`, regroupe les relations de coprésence entre les personnages. Par défaut, tous les personnages sont en communication (`speak`) avec tous les autres personnages. Cependant, la propriété d’un personnage a des conséquences automatiques sur sa relation avec les autres.
 
@@ -102,7 +102,7 @@ Dans un `<listPerson>`, regroupe les relations de coprésence entre les personna
 * les personnages appartenant à des groupes différents sont indifférents les uns des autres (`indifferent`)
 * [FG ?] les personnages appartenant à des groupes dont l'attribut `@role` est différent n'ont pas conscience de leur présence respective (`unaware`)
 
-####`<relation>`
+#### `<relation>`
 
 Une relation, toujours enfant d’un élément `<listRelation>`.
  
@@ -117,9 +117,9 @@ Une relation, toujours enfant d’un élément `<listRelation>`.
   * `"indifferent"` – @active a conscience de la présence de @passive, mais ne lui prête pas attention (c'est notamment le cas des personnages réunis dans le même espace, mais qui participent à des scènes parallèles)
   * `"unaware"` – @active n'a pas conscience de la présence de @passive, soit parce que celui-ci est caché, soit parce que lui-même est endormi ou inconscient, soit parce que les deux personnages se trouvent dans des lieux distincts, soit par une convention théâtrale.
 		
-##Enchaînements
+## Enchaînements
 
-###Utilité
+### Utilité
 
 Par défaut, l’enchaînement entre deux configurations est évaluée
 
@@ -138,9 +138,9 @@ En effet, il arrive
   * que les personnages communs à deux configurations successives sortent et reviennent sur le plateau, qui reste donc vide en leur absence
   * qu’un personnage reste sur le plateau entre deux actes
   
-###Exemples
+### Exemples
 
-####Liaisons de perception
+#### Liaisons de perception
 	<listPerson type="configuration" xml:id="I01a">
         	<person corresp="#a"/>
 	</listPerson>
@@ -156,11 +156,11 @@ En effet, il arrive
         	<person corresp="#b"/>
 	</listPerson>
 
-####Ruptures-retours irrégulières
+#### Ruptures-retours irrégulières
 	<listPerson type="link">
 		<person corresp="#a" role="absent"/>
 	</listPerson>
-####Actes liés
+#### Actes liés
 			<listPerson type="configuration" xml:id="I05a">
         		<person corresp="#a"/>
 			</listPerson>
@@ -177,9 +177,9 @@ En effet, il arrive
     	    	<person corresp="#a"/>
 			</listPerson>
 	
-###Éléments utilisés
+### Éléments utilisés
 
-####`listPerson`
+#### `listPerson`
   * Contenu dans
     * `div type="act"`
     * `div type="scene"`
@@ -199,7 +199,7 @@ On place cet élément juste avant l’élément `listPerson type="configuration
     * `personGrp` (optionnel). Élément vide qui indique que le plateau reste vide entre deux configurations.
     * `listRelation` (optionnel). Définit les relations entre les personnages au moment de l’enchaînement (dans le cas d’une liaison de perception). Par défaut, aucun personnage n'a conscience de la présence des personnages appartenant à une autre configuration.
         
-####`person`
+#### `person`
   * Contenu dans
     * `listPerson`
   * Attributs
@@ -212,13 +212,13 @@ On place cet élément juste avant l’élément `listPerson type="configuration
     Dans la mesure où un acessoire possède en partie les mêmes propriétés qu'un personnage (il peut être présent ou absent du plateau, et être aperçu ou ignoré), on peut l'indiquer dans un élément `person` afin d'indiquer une *liaison d'objet* (un objet reste sur le plateau entre deux configurations)
 
 
-####`listRelation`
+#### `listRelation`
   * Contenu dans
     * `listPerson`
   * Contient
     * `relation`
 
-####`relation`
+#### `relation`
   * Contenu dans
     * `listRelation`
   * Attribut
