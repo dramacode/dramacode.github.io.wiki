@@ -36,3 +36,13 @@ Question à discuter, par quelle lettre faire commencer l’identifiant d’un v
 * l ? logique TEI `<l n="102" xml:id="l102">`, ce qui assure qu’il n’y a pas de collision avec d’autre composants textuels (mot=`<w>`, paragraphe=`<p>`, page =`<pb>`…)
 * ou v ? pour vers ? (pas encore de collision TEI)
 IG: je vote pour l, parce que l'anglais est la langue de circulation TEI la plus répandue, mais je conçois que l'argument soit discutable... En tout cas, l assure une plus grande lisibilité par les non-francophones, qui peuvent avoir besoin d'interroger nos textes.
+
+Remarque de Lou : A mon avis, c'est plus important d'assurer que les valeurs xml:id soient UNIQUES pour  un corpus  de textes extraits de votre magnifique collection. Pourquoi pas  
+
+* inventer un code unique pour chacun des textes (3 lettres suffirait pour des milliers de documents!) et lui fournir comme identifiant de l'élément racine TEI
+
+* utiliser ce meme code comme préfix pour tout autre valeur d'un attribut xml:id
+
+Oui c'est un peu plus verbose. Mais ce sont des valeurs a traiter automatiquement... Oui c'est chiant de faire une modification de tout le corpus déjà en ligne. mais github est construit pour faciliter cela... Et oui, d'autres solutions sont envisageables. Mais la possibilité de traiter ensemble une selection faite dans ce fonds de textes dans un environnement XML classique me semble assez importante!
+
+ 
